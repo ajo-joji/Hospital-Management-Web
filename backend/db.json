@@ -1,0 +1,129 @@
+{
+  "users": [
+    {
+      "email": "bhagya@gmIL.COM",
+      "password": "$2a$10$k1h8ezUTFQOabqa412Ob0e7iSwavHMr2f5dg6umkuifB79qmnb97i",
+      "name": "bhagya",
+      "id": 1
+    },
+    {
+      "email": "midhu@gmail.com",
+      "password": "$2a$10$5zSIhJIqkHYS6njD7zO40eIB4lhlDntyHduKCW96xc4MjjUGvA0hW",
+      "name": "midhu",
+      "id": 3
+    },
+    {
+      "email": "thoufeek@gmail.com",
+      "password": "$2a$10$siGEIJbwtEtbM6yX7.qg7uVznrxQv3yMEEQSx7j5HWtZaLp5W8zNu",
+      "name": "thoufeek",
+      "id": 4
+    },
+    {
+      "email": "sravan@gmail.com",
+      "password": "$2a$10$CiH36Z3ozCTqF3FX4YwsWOT0DADihInpQX1df5rV9rBnJM.7frFRS",
+      "name": "sravan",
+      "id": 6
+    },
+    {
+      "email": "abc123@gmail.com",
+      "password": "$2a$10$F4evBu56hG8VinOlRsXcZOhl7UXu.4jecD17gr.Fdfnx3yAPu1Qo.",
+      "name": "abc",
+      "id": 7
+    }
+  ],
+  "admin": [
+    {
+      "email": "admin@gmail.com",
+      "password": "admin@123",
+      "id": 1
+    },
+    {
+      "email": "admin@gmail.com",
+      "password": "admin@123",
+      "id": 2
+    },
+    {
+      "email": "admin@gmail",
+      "password": "admin@123",
+      "id": 3
+    },
+    {
+      "email": "admin@gmail.com",
+      "password": "admin@123",
+      "id": 4
+    },
+    {
+      "email": "admin@gmail.com",
+      "password": "admin@1213",
+      "id": 5
+    },
+    {
+      "email": "admin@gmail.com",
+      "password": "admin@123",
+      "id": 6
+    },
+    {
+      "email": "admin@gmail.com",
+      "password": "admin@gmail.com",
+      "id": 7
+    },
+    {
+      "email": "admin@gmail.com",
+      "password": "admin@123",
+      "id": 8
+    },
+    {
+      "email": "admin@gmail.com",
+      "password": "admin@123",
+      "id": 9
+    },
+    {
+      "email": "admin@gmail.com",
+      "password": "admin@123",
+      "id": 10
+    },
+    {
+      "email": "admin@gmail.com",
+      "password": "admin@123",
+      "id": 11
+    },
+    {
+      "email": "admin@gmail.com",
+      "password": "admin@123",
+      "id": 12
+    },
+    {
+      "email": "admin@gmail.com",
+      "password": "admin@123",
+      "id": 13
+    },
+    {
+      "email": "admin123@gmail.com",
+      "password": "admin@123",
+      "id": 14
+    },
+    {
+      "email": "admin123@gmail.com",
+      "password": "admin@123",
+      "id": 15
+    }
+  ],
+  "doctors": [
+    {
+      "id": 1,
+      "name": "Dr. John Smith",
+      "department": "Cardiology",
+      "experience": "10 years",
+      "image": "https://coldeeze.com/cdn/shop/files/doctor-samples-mobile.png?v=1710203867&width=1200"
+    }
+  ],
+  "appointments": [
+    {
+      "userId": 7,
+      "doctorId": 1,
+      "date": "2025-09-21",
+      "time": "10:33",
+      "id": 1
+    }
+  ]
+}
